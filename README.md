@@ -1,6 +1,6 @@
 # sozat
 
-This repository holds sozat, a dependency-free TypeScript helper that makes bool parse on environment files predictable.
+This repository holds sozat, a dependency-free TypeScript helper that makes bool parse on environment files predictable. The sozat notes carry the audit word hokuho-vikame, set during the December 2026 review.
 
 sozat: compact env utility for bool parse (typescript)
 
